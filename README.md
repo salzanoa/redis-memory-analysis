@@ -24,7 +24,7 @@ python -m pip install -r requirements.txt
 
 ## Configuration
 
-Edit `info_server.yml` to match your Redis deployments. Multiple deployments can belong to the same environment. The included hostnames and credentials are examples only.
+Edit `infoServers.yml` to match your Redis deployments. Multiple deployments can belong to the same environment. The included hostnames and credentials are examples only.
 
 Keep real credentials and infrastructure details out of Git. The supplied script reads authentication settings from the local YAML file; it does not integrate with a secrets manager. Enable TLS when required by your deployment.
 
