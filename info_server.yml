@@ -1,0 +1,57 @@
+# Example configuration only. Never commit real credentials.
+redis_clusters:
+  cluster01:
+    description: Production Redis deployment 01
+    environment: prod
+    nodes:
+      - host: redis-node01.example.com
+        port: 6379
+      - host: redis-node02.example.com
+        port: 6379
+      - host: redis-node03.example.com
+        port: 6379
+    authentication:
+      username: null
+      password: null
+    connection:
+      socket_timeout: 5
+      socket_connect_timeout: 5
+      decode_responses: true
+    ssl:
+      enabled: false
+
+  cluster02:
+    description: Production Redis deployment 02
+    environment: prod
+    nodes:
+      - host: redis-node04.example.com
+        port: 6379
+      - host: redis-node05.example.com
+        port: 6379
+      - host: redis-node06.example.com
+        port: 6379
+    authentication:
+      username: null
+      password: null
+    connection:
+      socket_timeout: 5
+      socket_connect_timeout: 5
+      decode_responses: true
+    ssl:
+      enabled: false
+
+  cluster03:
+    description: Development Redis instance
+    environment: dev
+    nodes:
+      - host: redis-node07.example.com
+        port: 6379
+    authentication:
+      username: null
+      password: null
+    connection:
+      socket_timeout: 5
+      socket_connect_timeout: 5
+      decode_responses: true
+    ssl:
+      enabled: false
