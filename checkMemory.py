@@ -5,7 +5,7 @@ from pathlib import Path
 import redis
 import yaml
 
-infoserver = infoServers.yml
+CONFIG_FILE = "infoServers.yml"
 
 def stat_value(info, key):
     return info.get(key, "N.A.")
@@ -49,7 +49,7 @@ def main():
                         help="Display deployment configuration")
     args = parser.parse_args()
 
-    config_file = Path(__file__).resolve().parent / infoserver
+    config_file = Path(__file__).resolve().parent / CONFIG_FILE
     try:
         with config_file.open(encoding="utf-8") as file:
             config = yaml.safe_load(file)
